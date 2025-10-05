@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omer's Sportswear</title>
+  <meta name="description" content="Omer's Sportswear - Shoes and hoodies for everyday wear.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #111;
+      margin: 0;
+      line-height: 1.5;
+    }
+    header {
+      text-align: center;
+      padding: 40px 20px;
+      background: #1e90ff;
+      color: white;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: white;
+      border-bottom: 1px solid #ccc;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #1e90ff;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #0070e0;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://images.unsplash.com/photo-1517503734008-5f21c90e05b2?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: white;
+    }
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    section h2 {
+      color: #1e90ff;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #ddd;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .card h3 {
+      margin: 10px 0 5px;
+    }
+    .card p {
+      font-size: 0.9rem;
+      padding: 0 10px 10px;
+      color: #666;
+    }
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      background: #111;
+      color: white;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Omer's Sportswear</h1>
+    <p>Comfort • Style • Everyday</p>
+  </header>
+
+  <nav>
+    <a href="#shoes">Shoes</a>
+    <a href="#hoodies">Hoodies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Move Your Way</h2>
+    <p>Simple, reliable shoes and hoodies for every day.</p>
+  </section>
+
+  <section id="shoes">
+    <h2>Shoes</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1579338559194-a162d19bf842?auto=format&fit=crop&w=800&q=80" alt="Super Flashy Ultra Shoe">
+        <h3>Super Flashy Ultra</h3>
+        <p>Lightweight and comfortable for everyday running.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=800&q=80" alt="Red Phantom Runner">
+        <h3>Red Phantom Runner</h3>
+        <p>Bold design, soft soles, and reliable comfort.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="hoodies">
+    <h2>Hoodies</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80" alt="Black Dragon Hoodie">
+        <h3>Black Dragon</h3>
+        <p>Simple and warm, perfect for daily wear.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="Arctic Blaze Hoodie">
+        <h3>Arctic Blaze</h3>
+        <p>Soft fabric with a clean, classic look.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>Visit us at: Omer’s Sportswear HQ</p>
+    <p>Call: +971-555-654321</p>
+    <p>© 2025 Omer’s Sportswear</p>
+  </footer>
+
+</body>
+</html>
